@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Daily Tasks</title>
+
+</head>
+<body>
+  <header class="banner"><div class="wrap"><span class="eyebrow">DAILY PLANNER</span><h1>My Daily Tasks</h1><p>Plan the day, one task at a time.</p></div></header>
+  <main class="wrap">
+    <section class="panel" aria-labelledby="new-heading">
+      <h2 id="new-heading">Add a task</h2>
+      <form class="task-form">
+        <label>Task title<input name="title" placeholder="Enter task title"></label>
+        <label>Due date<input name="date" type="date"></label>
+        <label>Priority<select name="priority"><option>Low</option><option>Medium</option><option>High</option></select></label>
+        <button type="button" class="primary">Add Task</button>
+      </form>
+    </section>
+    <section class="panel" aria-labelledby="list-heading">
+      <div class="list-header"><h2 id="list-heading">Task list</h2>
+      <div class="filters" aria-label="Task filters"><button class="selected">All</button><button>Active</button><button>Completed</button></div></div>
+      <ul class="tasks">
+      <li class="task ">
+        <input type="checkbox" aria-label="Complete Review project brief" >
+        <div class="details"><strong>Review project brief</strong><small>Due 2027-01-02</small></div>
+        <span class="priority high">High</span>
+        <div class="actions"><button>Edit</button><button>Delete</button></div>
+      </li>
+      <li class="task ">
+        <input type="checkbox" aria-label="Complete Sketch page layout" >
+        <div class="details"><strong>Sketch page layout</strong><small>Due 2027-01-03</small></div>
+        <span class="priority medium">Medium</span>
+        <div class="actions"><button>Edit</button><button>Delete</button></div>
+      </li>
+      <li class="task done">
+        <input type="checkbox" aria-label="Complete Organize notes" checked>
+        <div class="details"><strong>Organize notes</strong><small>Due 2027-01-04</small></div>
+        <span class="priority low">Low</span>
+        <div class="actions"><button>Edit</button><button>Delete</button></div>
+      </li>
+      <li class="task ">
+        <input type="checkbox" aria-label="Complete Prepare sample tasks" >
+        <div class="details"><strong>Prepare sample tasks</strong><small>Due 2027-01-05</small></div>
+        <span class="priority medium">Medium</span>
+        <div class="actions"><button>Edit</button><button>Delete</button></div>
+      </li>
+      <li class="task done">
+        <input type="checkbox" aria-label="Complete Read HTML notes" checked>
+        <div class="details"><strong>Read HTML notes</strong><small>Due 2027-01-06</small></div>
+        <span class="priority low">Low</span>
+        <div class="actions"><button>Edit</button><button>Delete</button></div>
+      </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="wrap">My Daily Tasks · Static layout exercise</footer>
+</body>
+</html>
